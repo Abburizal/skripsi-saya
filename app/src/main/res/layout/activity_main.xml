@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Splash Screen Layout -->
+    <LinearLayout
+        android:id="@+id/splashLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <ImageView
+            android:id="@+id/ic_paxel_logo"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@mipmap/ic_paxel_logo"
+            app:srcCompat="@mipmap/ic_paxel_logo"
+            app:tint="@color/ic_paxel_logo_background"
+            tools:srcCompat="@mipmap/ic_paxel_logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Paxel AR SpaceScan"
+            android:textColor="@color/ic_paxel_logo_background"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:indeterminateTint="@color/ic_paxel_logo_background" />
+
+    </LinearLayout>
+
+    <!-- Main Menu Layout -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mainLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="Paxel AR SpaceScan"
+            android:textColor="@color/ic_paxel_logo_background"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ukur paket dengan teknologi AR"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStartMeasurement"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:backgroundTint="@color/paxel_red"
+            android:text="Mulai Pengukuran"
+            android:textSize="18sp"
+            app:cornerRadius="12dp"
+            app:icon="@drawable/ic_camera"
+            app:iconGravity="textStart"
+            app:iconSize="28dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHistory"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/white"
+            android:text="Riwayat Pengukuran"
+            android:textColor="@color/paxel_red"
+            app:cornerRadius="12dp"
+            app:icon="@drawable/ic_history"
+            app:iconTint="@color/paxel_red"
+            app:strokeColor="@color/paxel_red"
+            app:strokeWidth="2dp"
+            app:layout_constraintEnd_toEndOf="@id/btnStartMeasurement"
+            app:layout_constraintStart_toStartOf="@id/btnStartMeasurement"
+            app:layout_constraintTop_toBottomOf="@id/btnStartMeasurement" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSettings"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/white"
+            android:text="Pengaturan"
+            android:textColor="@color/paxel_red"
+            app:cornerRadius="12dp"
+            app:icon="@drawable/ic_settings"
+            app:iconTint="@color/paxel_red"
+            app:strokeColor="@color/paxel_red"
+            app:strokeWidth="2dp"
+            app:layout_constraintEnd_toEndOf="@id/btnStartMeasurement"
+            app:layout_constraintStart_toStartOf="@id/btnStartMeasurement"
+            app:layout_constraintTop_toBottomOf="@id/btnHistory" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

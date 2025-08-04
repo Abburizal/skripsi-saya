@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Paxel AR SpaceScan</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Paxel AR SpaceScan</string>
+    <string name="main_subtitle">Ukur paket dengan teknologi AR</string>
+    <string name="btn_start_measurement">Mulai Pengukuran</string>
+    <string name="btn_history">Riwayat Pengukuran</string>
+    <string name="btn_settings">Pengaturan</string>
+
+    <!-- AR Measurement -->
+    <string name="instruction_tap_points">Ketuk 8 titik sudut paket untuk mulai mengukur</string>
+    <string name="instruction_calculating">Menghitung dimensi...</string>
+    <string name="tracking_status_searching">Mencari permukaan...</string>
+    <string name="point_counter_format">%d/%d titik</string>
+    <string name="btn_undo">Hapus Titik</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_package_name_title">Masukkan Nama/ID Paket</string>
+    <string name="dialog_package_name_hint">Nama/ID Paket</string>
+    <string name="dialog_reset_title">Reset Pengukuran</string>
+    <string name="dialog_reset_message">Hapus semua titik dan mulai dari awal?</string>
+    <string name="dialog_dimension_warning_title">Peringatan Ukuran</string>
+    <string name="dialog_dimension_warning_message">Dimensi paket melebihi 50cm. Lanjutkan menyimpan?</string>
+
+    <!-- Result Activity -->
+    <string name="result_title">Hasil Pengukuran</string>
+    <string name="label_package_name">Nama Paket</string>
+    <string name="label_dimensions">Dimensi</string>
+    <string name="label_length">Panjang</string>
+    <string name="label_width">Lebar</string>
+    <string name="label_height">Tinggi</string>
+    <string name="label_volume">Volume</string>
+    <string name="label_volumetric_weight">Berat Volumetrik</string>
+    <string name="label_timestamp">Waktu: %s</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_saved">Tersimpan</string>
+    <string name="btn_new_measurement">Pengukuran Baru</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_title">Izin Kamera Diperlukan</string>
+    <string name="permission_camera_message">Aplikasi memerlukan akses kamera untuk menggunakan fitur AR dalam mengukur paket.</string>
+    <string name="permission_camera_denied">Izin kamera diperlukan untuk menggunakan fitur AR</string>
+
+    <!-- Errors -->
+    <string name="error_arcore_not_supported">Perangkat tidak mendukung ARCore</string>
+    <string name="error_arcore_install_required">Mohon install ARCore terlebih dahulu</string>
+    <string name="error_arcore_install_failed">Gagal menginstall ARCore</string>
+    <string name="error_package_name_empty">Nama paket tidak boleh kosong</string>
+    <string name="error_max_points_reached">Sudah mencapai 8 titik maksimal</string>
+    <string name="error_model_not_ready">Model belum siap</string>
+    <string name="error_point_too_far">Titik terlalu jauh (maks 2 meter)</string>
+    <string name="error_calculation_failed">Gagal menghitung dimensi. Coba atur ulang titik.</string>
+    <string name="error_measurement_not_found">Data pengukuran tidak ditemukan</string>
+    <string name="error_ar_session_failed">Gagal melanjutkan AR session</string>
+
+    <!-- Success Messages -->
+    <string name="success_measurement_saved">Data pengukuran berhasil disimpan</string>
+
+    <!-- Common -->
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="allow">Izinkan</string>
+    <string name="retry">Ulangi</string>
+    <string name="feature_coming_soon">Fitur %s akan segera hadir</string>
+</resources>
